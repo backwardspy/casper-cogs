@@ -3,13 +3,15 @@ name = "casper-cogs"
 version = "0.1.0"
 description = "casper's brain"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
   "pendulum>=3.2.0",
 ]
 
 [dependency-groups]
 dev = [
+  "pip>=26.3",
+  "pytest>=9.2.0",
   "red-discordbot>=3.5.24",
 ]
 
@@ -26,3 +28,10 @@ ignore = [
   "D107",
   "S311",
 ]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004", "S101", "SLF001"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

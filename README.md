@@ -9,9 +9,12 @@ will actually use them. feel free to create issues/PRs if i'm wrong!
 
 ### [meatball day](meatballday/cog.py)
 
-TODO:
+people born on february 29th get their meatball day on february 28th in years that
+aren't leap years.
 
-- make sure chosen dates are actually valid for that month
-- allow leaplings to pick between february 28th and march 1st as a backup option
+## development
 
-### [wordle react](wordlereact/cog.py)
+```console
+$ uv sync
+$ uv run pytest
+```

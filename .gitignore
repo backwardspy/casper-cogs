@@ -1,3 +1,5 @@
 .red-data/
 .vscode/
 __pycache__/
+.pytest_cache/
+.coverage
